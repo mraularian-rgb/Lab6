@@ -1,0 +1,24 @@
+h1, h2{
+  background-color: black;
+  color: white;
+}
+.text-center {
+	text-align: center;
+}
+
+#rounded-img{
+	border-radius: 50px;
+}
+
+table, td, th{
+	border: 2px groove;
+}
+
+.tnr{
+	font-family: "Times New Roman";
+}
+
+table{
+	outline-color: green:
+	outline-style: dotted;
+}
